@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 
 export default function Footer() {
@@ -6,9 +7,13 @@ export default function Footer() {
       <div className="wrap foot-grid">
         <div>
           <strong>Book_A_Taxi</strong>
-          <p>Reliable rides, fixed fares, one tap to book.</p>
+          <p>
+            A simple and user-friendly platform for planning
+            your next journey.
+          </p>
         </div>
-        <nav aria-label="Footer">
+
+        <nav aria-label="Footer navigation">
           <Link to="/">Home</Link>
           <Link to="/about">About Us</Link>
           <Link to="/services">Services</Link>
@@ -16,7 +21,10 @@ export default function Footer() {
           <Link to="/booking">Book a Ride</Link>
         </nav>
       </div>
-      <p className="copy">© {new Date().getFullYear()} Book_A_Taxi</p>
+
+      <p className="copy">
+        &copy; {new Date().getFullYear()} Book_A_Taxi. All rights reserved.
+      </p>
     </footer>
   );
 }
