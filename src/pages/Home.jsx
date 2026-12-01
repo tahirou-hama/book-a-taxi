@@ -1,47 +1,90 @@
+
 import { Link } from "react-router-dom";
 import { services } from "../data/services.js";
 
 export default function Home() {
   return (
     <>
+      {/* Hero Section */}
       <section className="hero">
         <div className="wrap hero-grid">
           <div>
-            <h1>Your taxi is closer than you think.</h1>
-            <p className="lead">Tell us where you are and where you are going. We send a verified driver with the fare agreed up front.</p>
+            <h1>Your journey starts with a simple booking.</h1>
+
+            <p className="lead">
+              Planning a trip? Choose your preferred ride, enter your
+              journey details, and review your booking request in just
+              a few simple steps.
+            </p>
+
             <div className="row">
-              <Link to="/booking" className="btn">Book a Ride</Link>
-              <Link to="/services" className="btn btn-ghost">See services</Link>
+              <Link to="/booking" className="btn">
+                Book a Ride
+              </Link>
+
+              <Link to="/services" className="btn btn-ghost">
+                Explore services
+              </Link>
             </div>
           </div>
-          <div className="meter" aria-label="Sample fare">
-            <span>Estimated fare</span>
-            <b>Fixed</b>
-            <small>Pickup in about 5 minutes</small>
+
+          <div className="meter" aria-label="Booking process overview">
+            <span>Your next journey</span>
+            <b>Simple</b>
+            <small>Choose a ride. Enter your details. Review your request.</small>
           </div>
         </div>
       </section>
 
+      {/* Services Section */}
       <section className="wrap section">
-        <h2>Pick the ride that fits your day</h2>
+        <h2>Choose a ride that fits your journey</h2>
+
+        <p className="lead">
+          Explore our available ride categories and select the option
+          that best matches your travel needs.
+        </p>
+
         <div className="grid">
           {services.slice(0, 3).map((s) => (
             <article className="card" key={s.id}>
               <h3>{s.name}</h3>
               <p>{s.text}</p>
-              <Link to={`/booking?service=${s.id}`}>Book this ride</Link>
+
+              <Link to={`/booking?service=${s.id}`}>
+                Select this service
+              </Link>
             </article>
           ))}
         </div>
+
+        <p style={{ marginTop: "24px" }}>
+          <Link to="/services" className="btn btn-ghost">
+            View all services
+          </Link>
+        </p>
       </section>
 
+      {/* Why Choose Us Section */}
       <section className="band">
         <div className="wrap">
-          <h2>Why riders stay with us</h2>
+          <h2>Designed around your journey</h2>
+
           <ul className="why">
-            <li><b>Verified drivers.</b> Every driver is background-checked and rated.</li>
-            <li><b>Fixed fares.</b> You see the price before you confirm.</li>
-            <li><b>Always available.</b> Rides around the clock, every day.</li>
+            <li>
+              <b>Multiple ride options.</b> Explore different service
+              categories for your travel needs.
+            </li>
+
+            <li>
+              <b>Simple booking process.</b> Enter your journey details
+              through an easy-to-use booking form.
+            </li>
+
+            <li>
+              <b>Clear journey information.</b> Review your pickup,
+              destination, date, time, and passenger details.
+            </li>
           </ul>
         </div>
       </section>

@@ -46,6 +46,18 @@ input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:2px solid
 .has-error input,.has-error select,.has-error textarea{border-color:var(--bad)}
 .err{color:var(--bad);margin:4px 0 0;font-size:.9rem}
 .success{background:#e8f5ee;border:2px solid var(--ok);padding:20px;border-radius:8px}
+
+.booking-summary {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 20px 0;
+}
+
+.booking-summary p {
+  margin: 8px 0;
+}
 /* footer */
 .footer{background:var(--road);color:#fff;padding:36px 0 12px;margin-top:40px}
 .foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
@@ -58,3 +70,20 @@ input,select,textarea{width:100%;font:inherit;padding:10px 12px;border:2px solid
   .hero-grid,.two,.three{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* 404 page */
+.not-found {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.error-code {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--taxi);
+  line-height: 1;
+  margin: 0 0 16px;
+}
